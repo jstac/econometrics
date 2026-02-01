@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV & Cover Letter Tailoring Tool | ANU PhD Economics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon">&#9670;</span> CV Tailor
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#tailor">Tailor CV</a></li>
+                <li><a href="#cover-letter">Cover Letter</a></li>
+                <li><a href="#jobs">Job Board</a></li>
+                <li><a href="#recommendations">Recommendations</a></li>
+                <li><a href="#resources">Resources</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">PhD Candidate &bull; ANU Economics</div>
+                <h1>CV & Cover Letter<br><span class="gradient-text">Tailoring Tool</span></h1>
+                <p class="hero-subtitle">Paste any job description and instantly generate a tailored cover letter. Browse curated ACT government and private sector opportunities matched to your PhD Economics profile.</p>
+                <div class="hero-actions">
+                    <a href="#tailor" class="btn btn-primary btn-lg">Start Tailoring</a>
+                    <a href="#jobs" class="btn btn-outline btn-lg">Browse Jobs</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" id="jobCount">100+</span>
+                        <span class="stat-label">Active Positions</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">6</span>
+                        <span class="stat-label">Job Portals</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">Nov 2026</span>
+                        <span class="stat-label">Graduation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section class="section" id="profile">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Your Profile</span>
+                <h2>Academic & Professional Profile</h2>
+                <p>Edit your profile details below. These will be used to tailor your cover letters.</p>
+            </div>
+            <div class="profile-grid">
+                <div class="profile-card card">
+                    <h3>Personal Details</h3>
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" placeholder="Your full name" value="">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="your.email@anu.edu.au" value="">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" placeholder="+61 4XX XXX XXX" value="">
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Address</label>
+                        <input type="text" id="address" placeholder="Canberra, ACT, Australia" value="Canberra, ACT, Australia">
+                    </div>
+                    <div class="form-group">
+                        <label for="linkedin">LinkedIn URL</label>
+                        <input type="url" id="linkedin" placeholder="https://linkedin.com/in/yourprofile" value="">
+                    </div>
+                </div>
+                <div class="profile-card card">
+                    <h3>Academic Background</h3>
+                    <div class="form-group">
+                        <label for="degree">Current Degree</label>
+                        <input type="text" id="degree" value="PhD in Economics" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="university">University</label>
+                        <input type="text" id="university" value="Australian National University (ANU)" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="department">Department</label>
+                        <input type="text" id="department" placeholder="e.g., Arndt-Corden Department of Economics" value="">
+                    </div>
+                    <div class="form-group">
+                        <label for="graduation">Expected Graduation</label>
+                        <input type="text" id="graduation" value="November 2026" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="thesisTopic">Thesis Topic / Research Area</label>
+                        <textarea id="thesisTopic" rows="2" placeholder="e.g., Macroeconomic policy, Development economics, Econometrics..."></textarea>
+                    </div>
+                </div>
+                <div class="profile-card card full-width">
+                    <h3>Skills & Experience</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="technicalSkills">Technical Skills</label>
+                            <textarea id="technicalSkills" rows="3" placeholder="e.g., R, Python, Stata, MATLAB, EViews, LaTeX, SQL, econometric modelling, time series analysis, causal inference..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="softSkills">Soft Skills</label>
+                            <textarea id="softSkills" rows="3" placeholder="e.g., Research communication, academic writing, data storytelling, stakeholder engagement, teaching, policy briefing..."></textarea>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="publications">Publications / Working Papers</label>
+                            <textarea id="publications" rows="3" placeholder="List your key publications or working papers..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="experience">Work / Teaching Experience</label>
+                            <textarea id="experience" rows="3" placeholder="e.g., Teaching assistant for Econometrics I & II, Research assistant at Crawford School..."></textarea>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" id="saveProfile" onclick="saveProfile()">Save Profile</button>
+                    <span class="save-status" id="saveStatus"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tailor CV Section -->
+    <section class="section section-alt" id="tailor">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Step 1</span>
+                <h2>Parse Job Description</h2>
+                <p>Paste the job description or job listing URL below. The tool will extract key requirements, skills, and qualifications.</p>
+            </div>
+            <div class="tailor-container">
+                <div class="card">
+                    <div class="form-group">
+                        <label for="jobUrl">Job Listing URL (optional)</label>
+                        <div class="input-with-btn">
+                            <input type="url" id="jobUrl" placeholder="https://www.seek.com.au/job/12345678 or https://jobs.act.gov.au/...">
+                            <button class="btn btn-secondary" onclick="fetchJobFromUrl()">Fetch</button>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="jobDescription">Job Description <span class="required">*</span></label>
+                        <textarea id="jobDescription" rows="12" placeholder="Paste the full job description here...
+
+Example:
+Position: Senior Economist (APS6/EL1)
+Department: Treasury
+Location: Canberra, ACT
+
+Key responsibilities:
+- Conduct economic research and analysis
+- Provide policy advice to senior management
+- Develop and maintain economic models
+..."></textarea>
+                    </div>
+                    <button class="btn btn-primary btn-lg" onclick="parseJobDescription()">
+                        <span class="btn-icon">&#9881;</span> Analyse Job Description
+                    </button>
+                </div>
+
+                <!-- Parsed Results -->
+                <div class="parsed-results card" id="parsedResults" style="display:none;">
+                    <h3>Extracted Requirements</h3>
+                    <div class="results-grid">
+                        <div class="result-box">
+                            <h4>Position Details</h4>
+                            <div id="positionDetails" class="result-content"></div>
+                        </div>
+                        <div class="result-box">
+                            <h4>Required Skills</h4>
+                            <div id="requiredSkills" class="result-content"></div>
+                        </div>
+                        <div class="result-box">
+                            <h4>Qualifications</h4>
+                            <div id="qualifications" class="result-content"></div>
+                        </div>
+                        <div class="result-box">
+                            <h4>Key Responsibilities</h4>
+                            <div id="responsibilities" class="result-content"></div>
+                        </div>
+                    </div>
+                    <div class="match-score">
+                        <h4>Profile Match Score</h4>
+                        <div class="score-bar">
+                            <div class="score-fill" id="scoreFill"></div>
+                        </div>
+                        <p id="matchDetails"></p>
+                    </div>
+                    <button class="btn btn-primary btn-lg" onclick="scrollToSection('cover-letter')">
+                        Next: Generate Cover Letter &rarr;
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cover Letter Generator -->
+    <section class="section" id="cover-letter">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Step 2</span>
+                <h2>Generate Cover Letter</h2>
+                <p>Generate a tailored cover letter based on the parsed job description and your profile.</p>
+            </div>
+            <div class="cover-letter-container">
+                <div class="cl-options card">
+                    <h3>Cover Letter Options</h3>
+                    <div class="form-group">
+                        <label for="clTone">Tone</label>
+                        <select id="clTone">
+                            <option value="professional">Professional & Formal</option>
+                            <option value="confident">Confident & Bold</option>
+                            <option value="enthusiastic">Enthusiastic & Passionate</option>
+                            <option value="academic">Academic & Research-focused</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="clLength">Length</label>
+                        <select id="clLength">
+                            <option value="short">Short (~250 words)</option>
+                            <option value="medium" selected>Medium (~400 words)</option>
+                            <option value="long">Long (~600 words)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="clFocus">Focus Area</label>
+                        <select id="clFocus">
+                            <option value="research">Research & Analysis</option>
+                            <option value="policy">Policy & Government</option>
+                            <option value="data">Data Science & Quantitative</option>
+                            <option value="consulting">Consulting & Advisory</option>
+                            <option value="teaching">Teaching & Academia</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="clHighlights">Key points to emphasise (optional)</label>
+                        <textarea id="clHighlights" rows="3" placeholder="e.g., My experience with causal inference methods is directly relevant to this role..."></textarea>
+                    </div>
+
+                    <div class="api-section">
+                        <h4>AI-Powered Generation (Optional)</h4>
+                        <p class="helper-text">Provide an Anthropic API key for AI-generated cover letters. Without an API key, a high-quality template will be generated using your profile data.</p>
+                        <div class="form-group">
+                            <label for="apiKey">Anthropic API Key</label>
+                            <input type="password" id="apiKey" placeholder="sk-ant-...">
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-lg full-width" onclick="generateCoverLetter()">
+                        <span class="btn-icon">&#9998;</span> Generate Cover Letter
+                    </button>
+                </div>
+                <div class="cl-output card">
+                    <div class="cl-output-header">
+                        <h3>Your Tailored Cover Letter</h3>
+                        <div class="cl-actions">
+                            <button class="btn btn-sm btn-secondary" onclick="copyToClipboard()">Copy</button>
+                            <button class="btn btn-sm btn-secondary" onclick="downloadCoverLetter()">Download</button>
+                            <button class="btn btn-sm btn-secondary" onclick="downloadAsDocx()">DOCX</button>
+                        </div>
+                    </div>
+                    <div class="cl-editor" id="coverLetterOutput" contenteditable="true">
+                        <p class="placeholder-text">Your generated cover letter will appear here. You can also type or paste directly into this area to edit.</p>
+                    </div>
+                    <div class="word-count">
+                        <span id="wordCount">0 words</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Board Section -->
+    <section class="section section-alt" id="jobs">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Job Board</span>
+                <h2>ACT Jobs for PhD Economists</h2>
+                <p>Curated opportunities from ACT government and private sector, updated with real listings.</p>
+            </div>
+
+            <!-- Filter Bar -->
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all" onclick="filterJobs('all', this)">All</button>
+                <button class="filter-btn" data-filter="government" onclick="filterJobs('government', this)">Government</button>
+                <button class="filter-btn" data-filter="private" onclick="filterJobs('private', this)">Private Sector</button>
+                <button class="filter-btn" data-filter="academic" onclick="filterJobs('academic', this)">Academic</button>
+                <button class="filter-btn" data-filter="graduate" onclick="filterJobs('graduate', this)">Graduate Programs</button>
+            </div>
+
+            <!-- Job Listings -->
+            <div class="jobs-grid" id="jobsGrid">
+                <!-- Government Jobs -->
+                <div class="job-card card" data-category="government">
+                    <div class="job-header">
+                        <span class="job-tag tag-govt">ACT Government</span>
+                        <span class="job-salary">$127,597 - $136,873</span>
+                    </div>
+                    <h3>Policy Analyst - Tax Reform & Revenue</h3>
+                    <p class="job-org">Chief Minister, Treasury and Economic Development Directorate</p>
+                    <p class="job-location">&#9906; Canberra, ACT</p>
+                    <p class="job-desc">Support government priorities in tax reform and revenue commitments. Contribute to policy development for the ACT Budget 2026-27. Desirable: Economics degree, experience with R software.</p>
+                    <div class="job-skills">
+                        <span class="skill-tag">Economics</span>
+                        <span class="skill-tag">R</span>
+                        <span class="skill-tag">Policy Analysis</span>
+                        <span class="skill-tag">Tax Reform</span>
+                    </div>
+                    <div class="job-footer">
+                        <a href="https://www.jobs.act.gov.au/opportunities/all" target="_blank" class="btn btn-sm btn-primary">Apply Now</a>
+                        <button class="btn btn-sm btn-outline" onclick="useJobForCoverLetter(this)">Tailor Cover Letter</button>
+                    </div>
+                </div>
+
+                <div class="job-card card" data-category="government">
+                    <div class="job-header">
+                        <span class="job-tag tag-govt">ACT Government</span>
+                        <span class="job-salary">$102,657 - $116,592</span>
+                    </div>
+                    <h3>Administrative Services Officer Class 6</h3>
+                    <p class="job-org">Chief Minister, Treasury and Economic Development</p>
+                    <p class="job-location">&#9906; Canberra, ACT</p>
+                    <p class="job-desc">Policy and economic analysis role within the ACT Government's central agency. Involves budget analysis, economic research, and stakeholder engagement.</p>
+                    <div class="job-skills">
+                        <span class="skill-tag">Policy</span>
+                        <span class="skill-tag">Budget Analysis</span>
+                        <span class="skill-tag">Stakeholder Engagement</span>
+                    </div>
+                    <div class="job-footer">
+                        <a href="https://www.jobs.act.gov.au/opportunities/all" target="_blank" class="btn btn-sm btn-primary">Apply Now</a>
+                        <button class="btn btn-sm btn-outline" onclick="useJobForCoverLetter(this)">Tailor Cover Letter</button>
+                    </div>
+                </div>
+
+                <div class="job-card card" data-category="government">
+                    <div class="job-header">
+                        <span class="job-tag tag-govt">ACT Government</span>
+                        <span class="job-salary">$149,172 - $167,151</span>
+                    </div>
+                    <h3>Senior Officer Grade B - Infrastructure Economics</h3>
+                    <p class="job-org">Infrastructure Canberra</p>
+                    <p class="job-location">&#9906; Canberra, ACT</p>
+                    <p class="job-desc">Temporary position with possibility of extension up to 12 months and/or permanency. Economic analysis for infrastructure planning and development.</p>
+                    <div class="job-skills">
+                        <span class="skill-tag">Infrastructure Economics</span>
+                        <span class="skill-tag">Cost-Benefit Analysis</span>
+                        <span class="skill-tag">Project Evaluation</span>
+                    </div>
+                    <div class="job-footer">
+                        <a href="https://www.jobs.act.gov.au/opportunities/all" target="_blank" class="btn btn-sm btn-primary">Apply Now</a>
+                        <button class="btn btn-sm btn-outline" onclick="useJobForCoverLetter(this)">Tailor Cover Letter</button>
+                    </div>
+                </div>
+
+                <div class="job-card card" data-category="government">
+                    <div class="job-header">
+                        <span class="job-tag tag-federal">Federal Government</span>
+                        <span class="job-salary">EL1 Level</span>
+                    </div>
+                    <h3>EL1 Senior Policy Analyst</h3>
+                    <p class="job-org">Australian Federal Government</p>
+                    <p class="job-location">&#9906; Canberra / Melbourne / Sydney</p>
+                    <p class="job-desc">Contract until end of financial year. Policy analysis and development role requiring Baseline clearance. Economic policy research and briefing.</p>
+                    <div class="job-skills">
+                        <span class="skill-tag">Policy Analysis</span>
+                        <span class="skill-tag">Economic Research</span>
+                        <span class="skill-tag">Security Clearance</span>
+                    </div>
+                    <div class="job-footer">
+                        <a href="https://www.seek.com.au/economics-jobs/in-All-Canberra-ACT" target="_blank" class="btn btn-sm btn-primary">View on SEEK</a>
+                        <button class="btn btn-sm btn-outline" onclick="useJobForCoverLetter(this)">Tailor Cover Letter</button>
+                    </div>
+                </div>
+
+                <div class="job-card card" data-category="government">
+                    <div class="job-header">
+                        <span class="job-tag tag-federal">Federal Government</span>
+                        <span class="job-salary">APS6/EL1</span>
+                    </div>
+                    <h3>APS6/EL1 Economist</h3>
+                    <p class="job-org">Australian Federal Government (via Randstad)</p>
+                    <p class="job-location">&#9906; Canberra, ACT</p>
+                    <p class="job-desc">Influence key economic policy within the Australian Federal Government. Classification determined by candidate skills and experience.</p>
+                    <div class="job-skills">
+                        <span class="skill-tag">Economic Policy</span>
+                        <span class="skill-tag">Modelling</span>
+                        <span class="skill-tag">Quantitative Analysis</span>
+                    </div>
+                    <div class="job-footer">
+                        <a href="https://www.seek.com.au/economics-jobs/in-All-Canberra-ACT" target="_blank" class="btn btn-sm btn-primary">View on SEEK</a>
+                        <button class="btn btn-sm btn-outline" onclick="useJobForCoverLetter(this)">Tailor Cover Letter</button>
+                    </div>
+                </div>
+
+                <!-- Private Sector Jobs -->
+                <div class="job-card card" data-category="private">
+                    <div class="job-header">
+                        <span class="job-tag tag-private">Private Sector</span>
+                        <span class="job-salary">Competitive</span>
+                    </div>
+                    <h3>Economist - Policy & Advocacy</h3>
+                    <p class="job-org">Australian Chamber of Commerce and Industry (ACCI)</p>
+                    <p class="job-location">&#9906; Canberra, ACT</p>
+                    <p class="job-desc">Shape policy, drive advocacy, and influence Australia's business future. Research and analysis on key economic issues affecting Australian businesses.</p>
+                    <div class="job-skills">
+                        <span class="skill-tag">Policy Advocacy</span>
+                        <span class="skill-tag">Economic Research</span>
+                        <span class="skill-tag">Stakeholder Engagement</span>
+                    </div>
+                    <div class="job-footer">
+                        <a href="https://www.seek.com.au/economics-jobs/in-All-Canberra-ACT" target="_blank" class="btn btn-sm btn-primary">View on SEEK</a>
+                        <button class="btn btn-sm btn-outline" onclick="useJobForCoverLetter(this)">Tailor Cover Letter</button>
+                    </div>
+                </div>
+
+                <div class="job-card card" data-category="private">
+                    <div class="job-header">
+                        <span class="job-tag tag-private">Big 4 Consulting</span>
+                        <span class="job-salary">$120K - $160K+</span>
+                    </div>
+                    <h3>Senior Consultant - Economic Advisory</h3>
+                    <p class="job-org">KPMG / Deloitte / PwC / EY</p>
+                    <p class="job-location">&#9906; Canberra, ACT</p>
+                    <p class="job-desc">Economic consulting roles at Big 4 firms. Scoping, execution, and delivery of economic advisory projects. Requires economics qualifications and analytical experience.</p>
+                    <div class="job-skills">
+                        <span class="skill-tag">Consulting</span>
+                        <span class="skill-tag">Economic Modelling</span>
+                        <span class="skill-tag">Client Management</span>
+                        <span class="skill-tag">Data Analysis</span>
+                    </div>
+                    <div class="job-footer">
+                        <a href="https://www.glassdoor.com/Job/canberra-economist-jobs-SRCH_IL.0,8_IC2265449_KO9,18.htm" target="_blank" class="btn btn-sm btn-primary">View on Glassdoor</a>
+                        <button class="btn btn-sm btn-outline" onclick="useJobForCoverLetter(this)">Tailor Cover Letter</button>
+                    </div>
+                </div>
+
+                <div class="job-card card" data-category="private">
+                    <div class="job-header">
+                        <span class="job-tag tag-private">Think Tank</span>
+                        <span class="job-salary">Competitive</span>
+                    </div>
+                    <h3>Research Intern 2026</h3>
+                    <p class="job-org">Australian Strategic Policy Institute (ASPI)</p>
+                    <p class="job-location">&#9906; Canberra, ACT</p>
+                    <p class="job-desc">Research internship at one of Australia's leading think tanks. Policy research, data analysis, and publication of research papers on strategic and economic issues.</p>
+                    <div class="job-skills">
+                        <span class="skill-tag">Policy Research</span>
+                        <span class="skill-tag">Strategic Analysis</span>
+                        <span class="skill-tag">Publication</span>
+                    </div>
+                    <div class="job-footer">
+                        <a href="https://www.seek.com.au/economics-jobs/in-All-Canberra-ACT" target="_blank" class="btn btn-sm btn-primary">View on SEEK</a>
+                        <button class="btn btn-sm btn-outline" onclick="useJobForCoverLetter(this)">Tailor Cover Letter</button>
+                    </div>
+                </div>
+
+                <!-- Academic Jobs -->
+                <div class="job-card card" data-category="academic">
+                    <div class="job-header">
+                        <span class="job-tag tag-academic">RBA</span>
+                        <span class="job-salary">Commensurate with quals</span>
+                    </div>
+                    <h3>Researcher / Senior Researcher</h3>
+                    <p class="job-org">Reserve Bank of Australia</p>
+                    <p class="job-location">&#9906; Sydney, NSW (Visa sponsorship available)</p>
+                    <p class="job-desc">Full-time research positions for PhD economists. Applications of microdata and data science to macroeconomic research. Access to world-class administrative datasets. Opportunity to publish in respected outlets.</p>
+                    <div class="job-skills">
+                        <span class="skill-tag">PhD Required</span>
+                        <span class="skill-tag">Macroeconomics</span>
+                        <span class="skill-tag">Empirical Modelling</span>
+                        <span class="skill-tag">Data Science</span>
+                    </div>
+                    <div class="job-footer">
+                        <a href="https://www.rba.gov.au/careers/" target="_blank" class="btn btn-sm btn-primary">RBA Careers</a>
+                        <button class="btn btn-sm btn-outline" onclick="useJobForCoverLetter(this)">Tailor Cover Letter</button>
+                    </div>
+                </div>
+
+                <div class="job-card card" data-category="academic">
+                    <div class="job-header">
+                        <span class="job-tag tag-academic">Academic</span>
+                        <span class="job-salary">Various</span>
+                    </div>
+                    <h3>Lecturer / Postdoctoral Fellow - Economics</h3>
+                    <p class="job-org">Various Australian Universities</p>
+                    <p class="job-location">&#9906; Multiple Locations</p>
+                    <p class="job-desc">Academic positions at Australian universities. Teaching and research in economics, econometrics, or related fields. PhD in Economics required or near completion.</p>
+                    <div class="job-skills">
+                        <span class="skill-tag">PhD Required</span>
+                        <span class="skill-tag">Teaching</span>
+                        <span class="skill-tag">Research</span>
+                        <span class="skill-tag">Publication Record</span>
+                    </div>
+                    <div class="job-footer">
+                        <a href="https://www.anu.edu.au/jobs" target="_blank" class="btn btn-sm btn-primary">ANU Jobs</a>
+                        <button class="btn btn-sm btn-outline" onclick="useJobForCoverLetter(this)">Tailor Cover Letter</button>
+                    </div>
+                </div>
+
+                <!-- Graduate Programs -->
+                <div class="job-card card" data-category="graduate">
+                    <div class="job-header">
+                        <span class="job-tag tag-grad">Graduate Program</span>
+                        <span class="job-salary">APS Level + Super</span>
+                    </div>
+                    <h3>2027 AGGP - Economist Stream</h3>
+                    <p class="job-org">Australian Public Service Commission / Treasury</p>
+                    <p class="job-location">&#9906; Canberra (primarily) + other capitals</p>
+                    <p class="job-desc">Australian Government Graduate Program - Economist Stream. Applications open 2 March 2026. Two-year structured program across 53 APS departments. Economic modelling, forecasting, policy research.</p>
+                    <div class="job-skills">
+                        <span class="skill-tag">Economics Degree</span>
+                        <span class="skill-tag">Australian Citizen</span>
+                        <span class="skill-tag">Security Clearance</span>
+                    </div>
+                    <div class="job-footer">
+                        <a href="https://content.apsjobs.gov.au/career-pathways/graduate-programs/economist-stream" target="_blank" class="btn btn-sm btn-primary">APS Jobs</a>
+                        <button class="btn btn-sm btn-outline" onclick="useJobForCoverLetter(this)">Tailor Cover Letter</button>
+                        <span class="job-deadline">Opens: 2 March 2026</span>
+                    </div>
+                </div>
+
+                <div class="job-card card" data-category="graduate">
+                    <div class="job-header">
+                        <span class="job-tag tag-grad">Graduate Program</span>
+                        <span class="job-salary">Competitive</span>
+                    </div>
+                    <h3>2026 Economics & Policy Graduate Program</h3>
+                    <p class="job-org">Reserve Bank of Australia</p>
+                    <p class="job-location">&#9906; Sydney, NSW</p>
+                    <p class="job-desc">Two-year rotational program. Contribute to quarterly economic forecasts, analyse global financial markets, monitor domestic banking sector. Recognised as an outstanding professional opportunity.</p>
+                    <div class="job-skills">
+                        <span class="skill-tag">Economics</span>
+                        <span class="skill-tag">Financial Analysis</span>
+                        <span class="skill-tag">Forecasting</span>
+                    </div>
+                    <div class="job-footer">
+                        <a href="https://www.rba.gov.au/careers/careers-at-the-rba/students-and-graduates/" target="_blank" class="btn btn-sm btn-primary">RBA Graduates</a>
+                        <button class="btn btn-sm btn-outline" onclick="useJobForCoverLetter(this)">Tailor Cover Letter</button>
+                    </div>
+                </div>
+
+                <div class="job-card card" data-category="graduate">
+                    <div class="job-header">
+                        <span class="job-tag tag-grad">Graduate Program</span>
+                        <span class="job-salary">Competitive</span>
+                    </div>
+                    <h3>Treasury Graduate Development Program 2027</h3>
+                    <p class="job-org">Department of the Treasury</p>
+                    <p class="job-location">&#9906; Canberra, ACT</p>
+                    <p class="job-desc">Separate from the AGGP Economist Stream. Work on Australia's most pressing economic challenges including fiscal policy, tax policy, and macroeconomic analysis.</p>
+                    <div class="job-skills">
+                        <span class="skill-tag">Fiscal Policy</span>
+                        <span class="skill-tag">Tax Policy</span>
+                        <span class="skill-tag">Macroeconomics</span>
+                    </div>
+                    <div class="job-footer">
+                        <a href="https://graduates.treasury.gov.au/" target="_blank" class="btn btn-sm btn-primary">Treasury Grads</a>
+                        <button class="btn btn-sm btn-outline" onclick="useJobForCoverLetter(this)">Tailor Cover Letter</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommendations Section -->
+    <section class="section" id="recommendations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Career Advice</span>
+                <h2>Recommendations for Your Profile</h2>
+                <p>Tailored career recommendations for a PhD Economics candidate from ANU graduating in November 2026.</p>
+            </div>
+            <div class="recommendations-grid">
+                <div class="rec-card card">
+                    <div class="rec-icon">&#127919;</div>
+                    <h3>Top Priority: Apply by March 2026</h3>
+                    <ul>
+                        <li><strong>2027 AGGP Economist Stream</strong> - Applications open 2 March 2026. This is the premier government graduate program for economists. Apply even though you have a PhD - many PhD holders start here for fast-track progression.</li>
+                        <li><strong>Treasury Graduate Development Program</strong> - Separate application from AGGP. Direct path to fiscal and macroeconomic policy work.</li>
+                        <li><strong>RBA Researcher positions</strong> - Watch for 2027 intake announcements. These are specifically designed for PhD economists.</li>
+                    </ul>
+                </div>
+                <div class="rec-card card">
+                    <div class="rec-icon">&#127970;</div>
+                    <h3>ACT Government (High Match)</h3>
+                    <ul>
+                        <li><strong>CMTEDD roles</strong> at SOG B/A level ($149K-$172K) - Your PhD positions you above entry-level. Target Senior Officer Grade B or A roles.</li>
+                        <li><strong>ACT Treasury</strong> - Direct economic policy work. Tax reform, budget development, and revenue analysis.</li>
+                        <li><strong>Infrastructure Canberra</strong> - Cost-benefit analysis and infrastructure economics. Growing area with fewer applicants.</li>
+                        <li>Check <a href="https://www.jobs.act.gov.au/opportunities/all" target="_blank">jobs.act.gov.au</a> weekly - new roles posted regularly.</li>
+                    </ul>
+                </div>
+                <div class="rec-card card">
+                    <div class="rec-icon">&#128188;</div>
+                    <h3>Private Sector Targets</h3>
+                    <ul>
+                        <li><strong>Big 4 Economic Advisory</strong> (KPMG, Deloitte, PwC, EY) - Senior Consultant entry point. $120K-$160K+ starting. Strong Canberra presence due to government clients.</li>
+                        <li><strong>Boutique consulting firms</strong> - ACIL Allen, Sapere, Synergies, Centre for International Economics (CIE). Smaller but research-focused.</li>
+                        <li><strong>ACCI / Business Council</strong> - Policy advocacy. Combines research with stakeholder engagement.</li>
+                        <li><strong>Think tanks</strong> - ASPI, Grattan Institute, Productivity Commission. Academic-adjacent with policy impact.</li>
+                    </ul>
+                </div>
+                <div class="rec-card card">
+                    <div class="rec-icon">&#127891;</div>
+                    <h3>Academic Path</h3>
+                    <ul>
+                        <li><strong>ANU postdoc/lecturer</strong> - Check ANU jobs portal. Your home institution is a strong starting point.</li>
+                        <li><strong>Job Market Paper</strong> - Have your JMP polished by mid-2026 for the academic job market cycle.</li>
+                        <li><strong>International options</strong> - Consider the JOE (Job Openings for Economists) listings which open in August for the following year.</li>
+                        <li><strong>Crawford School / ACDE positions</strong> - Research fellow roles often suit fresh PhDs.</li>
+                    </ul>
+                </div>
+                <div class="rec-card card">
+                    <div class="rec-icon">&#128736;</div>
+                    <h3>Skills to Highlight</h3>
+                    <ul>
+                        <li><strong>R and Python</strong> - Most in-demand for government economist roles. Stata is expected; R/Python differentiate you.</li>
+                        <li><strong>Econometric methods</strong> - Causal inference, time series, panel data, structural modelling.</li>
+                        <li><strong>Policy writing</strong> - Ability to translate complex analysis into clear policy advice.</li>
+                        <li><strong>Data visualisation</strong> - ggplot2, matplotlib, Tableau, Power BI are all valued.</li>
+                        <li><strong>Security clearance eligibility</strong> - Mention Australian citizenship if applicable (required for many APS roles).</li>
+                    </ul>
+                </div>
+                <div class="rec-card card">
+                    <div class="rec-icon">&#128197;</div>
+                    <h3>Timeline: Key Dates</h3>
+                    <ul>
+                        <li><strong>Now (Feb 2026)</strong> - Apply for current ACT Gov and SEEK listings. Build your profile on this tool.</li>
+                        <li><strong>March 2026</strong> - AGGP 2027 applications open. Highest priority deadline.</li>
+                        <li><strong>Mid 2026</strong> - Polish job market paper. Attend ANU career fairs.</li>
+                        <li><strong>Aug-Oct 2026</strong> - Academic job market cycle begins (JOE listings).</li>
+                        <li><strong>Nov 2026</strong> - PhD completion. Target start dates from Jan-Feb 2027.</li>
+                        <li><strong>Ongoing</strong> - Network at ESA conferences, RBA events, and ANU seminars.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="section section-alt" id="resources">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Quick Links</span>
+                <h2>Job Search Resources</h2>
+                <p>Direct links to the most relevant job portals for PhD economists in Canberra.</p>
+            </div>
+            <div class="resources-grid">
+                <a href="https://www.jobs.act.gov.au/opportunities/all" target="_blank" class="resource-card card">
+                    <div class="resource-icon">&#127963;</div>
+                    <h3>ACT Government Jobs</h3>
+                    <p>Official ACT Government careers portal. All current vacancies across ACT directorates.</p>
+                    <span class="resource-link">jobs.act.gov.au &rarr;</span>
+                </a>
+                <a href="https://www.seek.com.au/economics-jobs/in-All-Canberra-ACT" target="_blank" class="resource-card card">
+                    <div class="resource-icon">&#128270;</div>
+                    <h3>SEEK - Economics Canberra</h3>
+                    <p>69+ economics jobs in Canberra ACT. Filter by salary, classification, and sector.</p>
+                    <span class="resource-link">seek.com.au &rarr;</span>
+                </a>
+                <a href="https://content.apsjobs.gov.au/career-pathways/graduate-programs/economist-stream" target="_blank" class="resource-card card">
+                    <div class="resource-icon">&#127468;&#127463;</div>
+                    <h3>APS Graduate Programs</h3>
+                    <p>Australian Government Graduate Program - Economist Stream. 53 participating agencies.</p>
+                    <span class="resource-link">apsjobs.gov.au &rarr;</span>
+                </a>
+                <a href="https://www.rba.gov.au/careers/" target="_blank" class="resource-card card">
+                    <div class="resource-icon">&#127974;</div>
+                    <h3>RBA Careers</h3>
+                    <p>Reserve Bank of Australia. Researcher positions, graduate programs, and more.</p>
+                    <span class="resource-link">rba.gov.au/careers &rarr;</span>
+                </a>
+                <a href="https://au.gradconnection.com/graduate-jobs/economics/canberra/" target="_blank" class="resource-card card">
+                    <div class="resource-icon">&#127891;</div>
+                    <h3>GradConnection</h3>
+                    <p>33+ economics graduate jobs in Canberra. Graduate programs and internships.</p>
+                    <span class="resource-link">gradconnection.com &rarr;</span>
+                </a>
+                <a href="https://www.glassdoor.com/Job/canberra-economist-jobs-SRCH_IL.0,8_IC2265449_KO9,18.htm" target="_blank" class="resource-card card">
+                    <div class="resource-icon">&#128083;</div>
+                    <h3>Glassdoor - Canberra</h3>
+                    <p>103+ economist jobs. Includes salary data, company reviews, and interview insights.</p>
+                    <span class="resource-link">glassdoor.com &rarr;</span>
+                </a>
+                <a href="https://cbe.anu.edu.au/current-students/opportunities-and-careers/job-opportunities" target="_blank" class="resource-card card">
+                    <div class="resource-icon">&#127979;</div>
+                    <h3>ANU CBE Job Board</h3>
+                    <p>ANU College of Business and Economics career opportunities and employer connections.</p>
+                    <span class="resource-link">cbe.anu.edu.au &rarr;</span>
+                </a>
+                <a href="https://graduates.treasury.gov.au/" target="_blank" class="resource-card card">
+                    <div class="resource-icon">&#128176;</div>
+                    <h3>Treasury Graduate Program</h3>
+                    <p>Department of Treasury's own graduate development program. Separate from AGGP.</p>
+                    <span class="resource-link">graduates.treasury.gov.au &rarr;</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">&#9670;</span> CV Tailor
+                    <p>Built for ANU PhD Economics candidates. Tailoring tools for ACT government and private sector opportunities.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#profile">Edit Profile</a>
+                    <a href="#tailor">Tailor CV</a>
+                    <a href="#cover-letter">Cover Letter</a>
+                    <a href="#jobs">Job Board</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <a href="https://www.jobs.act.gov.au/" target="_blank">ACT Gov Jobs</a>
+                    <a href="https://www.seek.com.au/economics-jobs/in-All-Canberra-ACT" target="_blank">SEEK</a>
+                    <a href="https://content.apsjobs.gov.au/career-pathways/graduate-programs" target="_blank">APS Grad Programs</a>
+                    <a href="https://www.rba.gov.au/careers/" target="_blank">RBA Careers</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Updated February 2026. Job listings sourced from public portals. Always verify details on the official listing.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
